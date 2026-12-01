@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01T07:04:35.780+09:00",
+  "updated_at": "2026-12-01T10:04:38.185+09:00",
   "services": [
     {
       "name": "Muse",
       "weekly_remaining_pct": 0,
       "weekly_reset_at": "2026-12-04T22:45:00+09:00",
-      "note": "無料枠（サブスクリプションなし）。追加トークン 17% 使用（2.4B tokens left）"
+      "note": "無料枠（サブスクリプションなし）。追加トークン 18% 使用（2.4B tokens left）"
     },
     {
       "manual": true,
